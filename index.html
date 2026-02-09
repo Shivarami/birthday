@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday 🎂, Swagath!</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Pacifico&family=Courier+Prime&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="confetti"></canvas>
+    <div id="loading-screen">
+      <div class="loader-content">
+        <div class="progress-wrapper">
+          <div class="progress-bar-container">
+            <div id="progress-bar"></div>
+          </div>
+          <p id="loading-text">Initializing...</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="reveal-section" class="hidden">
+      <button id="reveal-btn">Click to Reveal Surprise! 🎁</button>
+    </div>
+
+    <div id="celebration-content" class="hidden">
+      <div class="container">
+        <div class="card">
+          <img
+            id="birthday-img"
+            src="Image.jpeg"
+            alt="Happy Birthday Swagath"
+            class="hidden"
+          />
+          <h1 id="main-heading"></h1>
+          <p id="thanks-message" class="hidden"></p>
+          <!-- Message removed as per request -->
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
